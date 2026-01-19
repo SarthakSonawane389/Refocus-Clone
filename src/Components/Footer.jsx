@@ -42,11 +42,11 @@ function Footer() {
           </div>
           <div className='basis-1/2 flex flex-col items-end'>
             <p className='text-right'>Refokus is a pioneering digital agency driven by design empowered by technology.</p>
-            <button className='px-3 px-2 bg-violet-500 mt-3`'>Enterprise Partner</button>
-          </div>
+            <button className='px-3 py-2 bg-violet-500 mt-3'>Enterprise Partner</button>
           </div>
         </div>
       </div>
+    </div>
   );
 }
 

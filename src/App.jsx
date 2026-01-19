@@ -8,7 +8,7 @@ import Footer from './Components/Footer'
 
 
 function App() {
-  return (``
+  return (
     <div className='w-full h-full bg-zinc-900 font-"satoshi" text-white'>
       <Navbar/>
       <Work/>
